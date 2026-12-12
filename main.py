@@ -215,7 +215,7 @@ def main():
     en_etkili_ifadeleri_ciz(train)
     yeni_cumleleri_tahmin_et(model)
 
-    joblib.dump(model, MODEL_KLASORU / "duygu_modeli.joblib")
+    joblib.dump(model, MODEL_KLASORU / "duygu_modeli.joblib", compress=3)
     print(f"\nGrafikler '{CIKTI_KLASORU}', model '{MODEL_KLASORU}' klasörüne kaydedildi.")
 
 

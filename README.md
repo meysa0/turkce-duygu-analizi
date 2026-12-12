@@ -79,22 +79,33 @@ python main.py --ornek 30000    # daha hızlı deneme
 python main.py --ornek 0        # tüm veriyi kullan (yavaş)
 ```
 
-Grafikler `sonuclar/`, eğitilen model `model/` klasörüne kaydedilir.
+Grafikler `sonuclar/`, eğitilen model `model/` klasörüne kaydedilir (`.joblib` dosyası).
+
+## Web arayüzü (Streamlit)
+
+Eğitilmiş modeli tarayıcıdan denemek için:
+
+```bash
+streamlit run app.py
+```
+
+Açılan sayfada bir cümle yaz ya da örnek butonlarından birini seç. Model duyguyu tahmin eder ve her sınıf için skorunu gösterir (skorlar olasılık değildir). Arayüz, `model/duygu_modeli.joblib` dosyasını kullanır. Bu dosya repoda hazırdır; kendin yeniden eğitmek istersen `python main.py` komutunu çalıştır.
 
 ## Klasör yapısı
 
 ```
 turkce-duygu-analizi/
 ├── main.py
+├── app.py
 ├── requirements.txt
 ├── data/
 │   └── ornek_cumleler.csv
 ├── sonuclar/
 └── model/
+    └── duygu_modeli.joblib
 ```
 
 ## Geliştirme fikirleri
 
-- Streamlit arayüzü eklemek
 - Hiperparametre ayarı (`GridSearchCV`)
 - Türkçe için hazır modellerle (örn. BERTurk) karşılaştırmak

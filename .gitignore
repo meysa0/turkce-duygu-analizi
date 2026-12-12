@@ -4,7 +4,6 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 .DS_Store
-# Büyük veri dosyaları ve eğitilmiş model repoya eklenmez (örnek dosya hariç)
+# Büyük veri dosyaları repoya eklenmez (örnek dosya hariç). Eğitilmiş model arayüz için repoda tutulur.
 data/train.csv
 data/test.csv
-model/
