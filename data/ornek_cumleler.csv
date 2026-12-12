@@ -1,0 +1,61 @@
+text,label,dataset
+"Ürün çok güzel, herkese tavsiye ederim",Positive,urun
+"Hızlı kargo, temiz alışveriş, teşekkür ederim",Positive,urun
+"Kalitesi harika, fiyatına göre çok iyi",Positive,urun
+"Bu filmi çok sevdim, oyunculuklar mükemmeldi",Positive,urun
+"Telefon gayet güzel, ben kırmızı aldım, çok şık duruyor",Positive,urun
+"Memnun kaldım, tekrar alırım",Positive,urun
+Paketleme özenliydi ve ürün tam beklediğim gibi geldi,Positive,urun
+Harika bir kokusu var ve tüm odayı sarıyor,Positive,urun
+"Çok rahat ve kullanışlı, bayıldım",Positive,urun
+"Satıcı çok ilgiliydi, sorunsuz bir alışveriş oldu",Positive,urun
+"Pil ömrü çok iyi, performansından çok memnunum",Positive,urun
+"Müthiş bir deneyimdi, kesinlikle öneririm",Positive,urun
+"Fiyat performans ürünü, kimseyi pişman etmez",Positive,urun
+"Gerçekten kaliteli bir ürün, elime çabuk geçti",Positive,urun
+"Çok şık bir tasarımı var, hayran kaldım",Positive,urun
+"Hikaye çok sürükleyici, bir solukta izledim",Positive,urun
+"Süper bir telefon, kamerası harika",Positive,urun
+"Beklentimin üzerinde çıktı, çok mutluyum",Positive,urun
+"Dayanıklı ve sağlam, uzun süre kullanılır",Positive,urun
+"Ürün orijinal ve sorunsuz çalışıyor, teşekkürler",Positive,urun
+"Ürün berbat, kesinlikle almayın",Negative,urun
+Kargo çok geç geldi ve paket ezikti,Negative,urun
+"Kalitesiz bir ürün, param boşa gitti",Negative,urun
+"Filmden hiç hoşlanmadım, çok sıkıcıydı",Negative,urun
+"Telefon bir haftada bozuldu, çok pişmanım",Negative,urun
+"Satıcı hiç ilgilenmedi, rezalet bir deneyim",Negative,urun
+"Beklediğim gibi çıkmadı, iade ediyorum",Negative,urun
+"Pil çok çabuk bitiyor, hiç memnun kalmadım",Negative,urun
+"Ürün orijinal değil, şüphelendim ve doğru çıktı",Negative,urun
+"Çok kötü bir hizmet, bir daha asla almam",Negative,urun
+"Malzeme kalitesi düşük, ilk günden çizildi",Negative,urun
+Oyunculuk kötüydü ve senaryo çok zayıftı,Negative,urun
+"Fiyatına değmez, çok pahalı ve kalitesiz",Negative,urun
+"Kutusu açılmış geldi, çok kızdım",Negative,urun
+"Sürekli donuyor, kullanması imkansız",Negative,urun
+"Hayal kırıklığı yaşadım, tavsiye etmem",Negative,urun
+"Boyutu yanlış geldi, müşteri hizmetleri de yardımcı olmadı",Negative,urun
+"Kokusu çok rahatsız edici, dayanamadım",Negative,urun
+"Çok yavaş çalışıyor, sinir bozucu",Negative,urun
+"Bozuk ürün gönderdiler, parayı geri istiyorum",Negative,urun
+"Ankara, Türkiye'nin başkentidir ve ikinci büyük şehridir",Notr,wiki
+Kral akbaba dikkat çekici renklere sahiptir,Notr,wiki
+"Bu köy, ilçe merkezine yirmi kilometre uzaklıktadır",Notr,wiki
+Anadolu Üniversitesi ve Marmara Üniversitesi mezunudur,Notr,wiki
+Savaş sonrası test pilotu olarak kariyerine devam etmiştir,Notr,wiki
+Beşinci sezonda diziye yeni oyuncular katılmıştır,Notr,wiki
+Bu mecazi kullanım Türkçeye Fransızcadan geçmiştir,Notr,wiki
+"Şehir, deniz seviyesinden yaklaşık iki yüz metre yüksektedir",Notr,wiki
+"Eser, on dokuzuncu yüzyılın ikinci yarısında yazılmıştır",Notr,wiki
+Nüfusun büyük bölümü tarımla geçinmektedir,Notr,wiki
+Kitap dört bölümden oluşmaktadır,Notr,wiki
+Tümen Komutanlığına atanmıştır,Notr,wiki
+Bölgede yıllık yağış miktarı beş yüz milimetredir,Notr,wiki
+"Takım, ligde on sekiz maç oynamıştır",Notr,wiki
+Köyün adı eski bir Türk boyundan gelmektedir,Notr,wiki
+"Müze, 1952 yılında halka açılmıştır",Notr,wiki
+"Bu tür, genellikle ormanlık alanlarda yaşar",Notr,wiki
+Yönetim kurulu yılda dört kez toplanır,Notr,wiki
+"Nehir, Karadeniz'e dökülmeden önce iki kola ayrılır",Notr,wiki
+"Film, 1998 yılında gösterime girmiştir",Notr,wiki

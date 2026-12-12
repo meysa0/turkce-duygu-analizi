@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+# Büyük veri dosyaları ve eğitilmiş model repoya eklenmez (örnek dosya hariç)
+data/train.csv
+data/test.csv
+model/
