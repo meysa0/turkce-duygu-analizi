@@ -25,12 +25,12 @@ Veri bulunamazsa program, `data/ornek_cumleler.csv` içindeki 60 cümlelik küç
 
 ## Sonuçlar
 
-`python main.py --ornek 30000` ile elde edildi: 30.000 cümleyle eğitim (olumlu 16.059, nötr 10.487, olumsuz 3.454), 48.948 cümlelik ayrı test verisinde değerlendirme.
+`python main.py --ornek 30000` ile elde edildi: 30.000 cümleyle eğitim (olumlu 16.059, nötr 10.487, olumsuz 3.454), 48.948 cümlelik ayrı test verisinde değerlendirme. Lojistik Regresyon ve Lineer SVM'de az örneği olan sınıfı güçlendirmek için `class_weight="balanced"` kullanıldı.
 
 | Model | Çapraz doğrulama makro F1 (3 kat) |
 |---|---|
 | Naive Bayes | 0.699 |
-| Lojistik Regresyon | 0.863 |
+| Lojistik Regresyon | 0.873 |
 | **Lineer SVM** | **0.887** |
 
 Lineer SVM, test verisinde **%94 doğruluk** ve **0.899 makro F1** verdi:
@@ -38,27 +38,30 @@ Lineer SVM, test verisinde **%94 doğruluk** ve **0.899 makro F1** verdi:
 | Sınıf | Kesinlik | Duyarlılık | F1 |
 |---|---|---|---|
 | Nötr | 0.99 | 1.00 | 0.99 |
-| Olumlu | 0.93 | 0.97 | 0.95 |
-| Olumsuz | 0.83 | 0.69 | 0.75 |
+| Olumlu | 0.94 | 0.95 | 0.95 |
+| Olumsuz | 0.77 | 0.74 | 0.76 |
 
 Kaynağa göre doğruluk:
 
 | Kaynak | Doğruluk | Cümle |
 |---|---|---|
 | wiki | 0.997 | 17.049 |
-| urun_yorumlari | 0.942 | 23.485 |
-| HUMIR | 0.877 | 6.414 |
-| magaza_yorumlari | 0.761 | 861 |
-| tweet-pn | 0.720 | 1.096 |
-| random | 0.442 | 43 |
+| urun_yorumlari | 0.937 | 23.485 |
+| HUMIR | 0.875 | 6.414 |
+| magaza_yorumlari | 0.797 | 861 |
+| tweet-pn | 0.688 | 1.096 |
+| random | 0.465 | 43 |
+
+`class_weight="balanced"` öncesinde olumsuz sınıf için kesinlik 0.83, duyarlılık 0.69, F1 0.75 idi. Ayar duyarlılığı artırdı, kesinliği düşürdü; makro F1 (0.899) değişmedi.
 
 ![Karışıklık matrisi](sonuclar/karisiklik_matrisi.png)
 ![Etkili kelimeler](sonuclar/etkili_kelimeler.png)
 
 ## Sınırlılıklar
 
-- **Nötr sınıf aslında "Vikipedi stili" öğreniyor.** Veri setinde nötr cümleler Vikipedi'den, olumlu ve olumsuzlar yorum sitelerinden geliyor. Model nötrü gerçekten "duygu yok" diye değil, resmi ve uzun ansiklopedi diline bakarak ayırıyor. Nötr sınıftaki 0.99 F1 ve wiki kaynağındaki 0.997 doğruluk bu yüzden şişkin. Nitekim "Ankara Türkiye'nin başkentidir" gibi kısa bir bilgi cümlesini denediğimde model nötr yerine olumlu tahmin etti.
-- **Olumsuz sınıf en zayıf halka.** Eğitimde en az örneği olan sınıf olduğu için duyarlılığı 0.69'da kaldı, olumsuz cümlelerin yaklaşık üçte biri kaçıyor.
+- **Nötr sınıf aslında "Vikipedi stili" öğreniyor.** Veri setinde nötr cümleler Vikipedi'den, olumlu ve olumsuzlar yorum sitelerinden geliyor. Model nötrü gerçekten "duygu yok" diye değil, resmi ve uzun ansiklopedi diline bakarak ayırıyor. Nötr sınıftaki 0.99 F1 ve wiki kaynağındaki 0.997 doğruluk bu yüzden şişkin. Ayar öncesi denemede "Ankara Türkiye'nin başkentidir" gibi kısa bir bilgi cümlesini model nötr yerine olumlu tahmin etti. Ayardan sonra aynı cümleyi doğru tahmin etti, ancak tek bir örnek sorunun çözüldüğünü göstermez.
+- **Olumsuz sınıf en zayıf halka.** Eğitimde en az örneği olan sınıf olduğu için F1 değeri 0.76'da kaldı, olumsuz cümlelerin yaklaşık dörtte biri kaçıyor.
+- **Tweetler ve mağaza yorumları** kısa ve gürültülü olduğu için ürün yorumlarına göre daha zayıf sonuç veriyor.
 - **Karışık duygulu cümleler** ("kargo geç geldi ama ürün güzel") tek etiketle tam temsil edilemiyor.
 - Hız için eğitimde verinin küçük bir kısmı (30.000 cümle) kullanıldı. `--ornek 0` ile tüm veriyle eğitmek sonuçları değiştirebilir.
 

@@ -110,9 +110,9 @@ def modelleri_kur():
     return {
         "Naive Bayes": make_pipeline(tfidf(), ComplementNB()),
         "Lojistik Regresyon": make_pipeline(
-            tfidf(), LogisticRegression(max_iter=200)
+            tfidf(), LogisticRegression(max_iter=200, class_weight="balanced")
         ),
-        "Lineer SVM": make_pipeline(tfidf(), LinearSVC()),
+        "Lineer SVM": make_pipeline(tfidf(), LinearSVC(class_weight="balanced")),
     }
 
 
