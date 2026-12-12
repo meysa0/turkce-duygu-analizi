@@ -1,5 +1,7 @@
 # Türkçe Duygu Analizi
 
+**[Canlı demo](https://apb3elsuatecbisvea9rrw.streamlit.app)**: uygulamayı tarayıcıdan dene.
+
 Türkçe cümlelerin duygusunu **Olumlu**, **Olumsuz** veya **Nötr** olarak tahmin eden bir makine öğrenmesi projesi.
 
 ## Neler yapıyor?
