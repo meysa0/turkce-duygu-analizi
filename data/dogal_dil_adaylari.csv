@@ -1,0 +1,12 @@
+﻿text,onerilen_etiket,yorum,eslesen_dosyalar,durum,etiket_onayi
+Ortalama bir yemekti.,Notr,bağlama bağlı,yok,inceleme,onaylandı
+Aşırı iyi değildi ama olsun.,Negative,bağlama bağlı,yok,inceleme,onaylandı
+babam beni arayacakmış,Notr,açık,yok,aday,onaylandı
+sevgilimle tiyatroya gidiyoruz,Notr,açık,yok,aday,onaylandı
+vasatın üstü bir restoranmış,Positive,bağlama bağlı,yok,inceleme,onaylandı
+Çok beğenmedim,Negative,açık,test.csv,örtüşme,onaylandı
+bu restoran iğrenç,Negative,açık,yok,aday,onaylandı
+seni hiç sevmiyorum,Negative,açık,yok,aday,onaylandı
+senden nefret ediyorum,Negative,açık,yok,aday,onaylandı
+bir daha konuşmayalım,Negative,bağlama bağlı,yok,inceleme,onaylandı
+canımı sıktı,Negative,açık,yok,aday,onaylandı

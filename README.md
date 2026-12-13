@@ -1,113 +1,81 @@
 # Türkçe Duygu Analizi
 
-**[Canlı demo](https://apb3elsuatecbisvea9rrw.streamlit.app)**: uygulamayı tarayıcıdan dene.
+Türkçe yorumları **olumlu**, **olumsuz** veya **nötr** olarak sınıflandıran Streamlit uygulaması. Tek bir cümleyi inceleyebilir, CSV veya Excel dosyası yükleyebilir ve modellerin hangi yorumlarda farklı karar verdiğini görebilirsiniz.
 
-Türkçe cümlelerin duygusunu **Olumlu**, **Olumsuz** veya **Nötr** olarak tahmin eden bir makine öğrenmesi projesi.
+[Hugging Face modeli](https://huggingface.co/meysa0/berturk-turkce-duygu-analizi) · [Canlı demo](https://apb3elsuatecbisvea9rrw.streamlit.app) · [Kurulum](#kurulum) · [Deney sonuçları](#deney-sonuçları) · [BERTurk eğitimi](berturk/README.md)
 
-## Neler yapıyor?
+> Hızlı bir deneme için **Hibrit SVM** seçin. **Karşılaştır** seçeneği iki modelin kararlarını yan yana gösterir. İlk BERTurk isteğinde yaklaşık 443 MB ağırlık indirilir.
 
-- Türkçe'ye uygun ön işleme: `I/İ` harflerini doğru küçültür, bağlantıları ve @kullanıcı ifadelerini temizler
-- Türkçe eklemeli bir dil olduğu için kelime yerine **karakter n-gramlarıyla** (2-5 harf) TF-IDF çıkarır
-- 3 modeli karşılaştırır: **Naive Bayes**, **Lojistik Regresyon**, **Lineer SVM** (makro F1 ile)
-- En iyi modeli ayrı test verisinde değerlendirir, **kaynağa göre doğruluğu** da gösterir
-- Karışıklık matrisi ve her duyguyu en çok işaret eden kelimelerin grafiğini kaydeder
+## Bir boşluk tahmini değiştirir mi?
 
-## Veri seti
+İlk deneyde model, “Ürün çok güzel.” cümlesini **olumlu**, “Ürün çok güzel .” biçimini ise **nötr** olarak sınıflandırdı. Eğitim örnekleminde nötr cümlelerin %98,92’si boşluk ve noktayla bitiyordu. Olumlu cümlelerde bu oran %0,67, olumsuzlarda %0,46 idi.
 
-[Turkish Sentiment Analysis Dataset](https://www.kaggle.com/datasets/winvoker/turkishsentimentanalysisdataset) (winvoker, Kaggle, CC BY-SA). Yaklaşık 490 bin etiketli cümle içerir. `text`, `label` (Positive / Negative / Notr) ve `dataset` (cümlenin kaynağı) sütunları vardır.
+Aynı 45 cümleyi iki noktalama biçimiyle sınadığımızda **42 tahmin değişti**. Noktalama işaretlerinden önceki boşlukları temizleyip modeli yeniden eğittikten sonra iki biçim de aynı girdiye dönüştü ve değişen tahmin sayısı sıfıra indi. Bununla birlikte noktasız cümlelerin sonuna nokta eklemek 10 tahmini değiştirdi. Bu deney, biçimsel ipuçlarının sonuçları nasıl etkileyebildiğini gösteriyor.
 
-**Not:** Nötr cümleler Vikipedi'den, olumlu ve olumsuz cümleler ürün yorumları ve tweetlerden gelir. Nötr sınıf farklı bir yazı türünden geldiği için modelin nötrü ayırması kolaydır. Bu yüzden nötr sınıftaki başarı, gerçek hayattaki nötr yorumlarda aynı olmayabilir.
+## Deney sonuçları
 
-### Veriyi indirme
+Hibrit SVM ve BERTurk aynı 30.240 eğitim örneğini kullandı. Aşağıda doğruluk ve makro F1 birlikte veriliyor. Makro F1, üç sınıfın F1 puanlarına eşit ağırlık verir.
 
-1. Kaggle'daki veri setinin sayfasından zip'i indir ve ayıkla.
-2. `train.csv` ve `test.csv` dosyalarını `data/` klasörüne koy.
+| Değerlendirme seti | Cümle | SVM doğruluk | BERTurk doğruluk | SVM makro F1 | BERTurk makro F1 |
+|---|---:|---:|---:|---:|---:|
+| Ana test | 48.920 | %93,97 | **%96,03** | 0,9032 | **0,9319** |
+| Günlük dil | 45 | %77,78 | **%91,11** | 0,7654 | **0,9117** |
+| Sentetik değerlendirme | 60 | %71,67 | **%86,67** | 0,7181 | **0,8688** |
+| Kullanıcı örnekleri | 10 | %50,00 | %50,00 | **0,3758** | 0,2778 |
 
-Veri bulunamazsa program, `data/ornek_cumleler.csv` içindeki 60 cümlelik küçük örnekle çalışır. Bu örnek sadece kodu denemek içindir. Büyük veri dosyaları `.gitignore` ile repodan dışarıda tutulur.
+![Dört değerlendirme setinde Hibrit SVM ile BERTurk doğrulukları](sonuclar/model_karsilastirma.png)
 
-## Sonuçlar
+BERTurk ana testte 46.979, SVM 45.971 doğru tahmin üretti. **Kullanıcı örneklerinde iki model de 5/10 doğru tahmin yaptı.** BERTurk bu gruptaki üç nötr cümleyi de olumlu sınıflandırdı. Küçük gruplardaki sonuçlar tek bir cümleyle bile belirgin biçimde değişebilir.
 
-`python main.py --ornek 30000` ile elde edildi: 30.000 cümleyle eğitim (olumlu 16.059, nötr 10.487, olumsuz 3.454), 48.948 cümlelik ayrı test verisinde değerlendirme. Lojistik Regresyon ve Lineer SVM'de az örneği olan sınıfı güçlendirmek için `class_weight="balanced"` kullanıldı.
+### Veri ve değerlendirme yöntemi
 
-| Model | Çapraz doğrulama makro F1 (3 kat) |
-|---|---|
-| Naive Bayes | 0.699 |
-| Lojistik Regresyon | 0.873 |
-| **Lineer SVM** | **0.887** |
+- **Kaynak** — [winvoker Türkçe duygu analizi veri seti](https://www.kaggle.com/datasets/winvoker/turkishsentimentanalysisdataset). Girdi alanları `text`, `label` ve `dataset`. Etiketler `Positive`, `Negative` ve `Notr`.
+- **Temizlik** — Bağlantılar ve kullanıcı adları kaldırılır. Boşluklar standartlaştırılır. Aynı temizlenmiş metne farklı etiketler verilen kayıtlar çıkarılır, tekrarlar tekilleştirilir. Ana testte ve 45 cümlelik günlük dil setinde yer alan metinler eğitimden çıkarılır. Benzer anlamlı cümleler bu kontrolden geçebilir.
+- **Eğitim** — Tabakalı örneklemle seçilen 30.000 kayıt, [240 sentetik örnekle](data/gunluk_turkce_240.csv) birleştirilir. Her duygu için 80 ek örnek vardır. Önceki 60 ve 120 satırlık dosyalar ayrı deney sürümleridir ve toplama dahil edilmez.
+- **Hibrit SVM** — Türkçeye uygun küçük harf dönüşümü, karakter (2–5) ve kelime (1–2) n-gramları, TF-IDF ve sınıf ağırlıklı LinearSVC kullanılır. Eğitimden ayrılan 6.000 cümlede `C = 0.25, 1, 4` karşılaştırıldı. En yüksek doğrulama makro F1 değeri 0,9057 ile `C = 0.25` ayarında elde edildi.
+- **BERTurk** — Büyük ve küçük harf ayrımı korunur. Son dört kodlayıcı bloğu, havuzlama katmanı ve sınıflandırıcı iki tur eğitildi. Uzun metinler özel tokenlar dahil 96 tokenla sınırlıdır. [Eğitim ayrıntıları](berturk/README.md) ve [karışıklık matrisleri](berturk/sonuc.json) depoda yer alır.
 
-Lineer SVM, test verisinde **%94 doğruluk** ve **0.899 makro F1** verdi:
+### Sonuçları yorumlarken
 
-| Sınıf | Kesinlik | Duyarlılık | F1 |
-|---|---|---|---|
-| Nötr | 0.99 | 1.00 | 0.99 |
-| Olumlu | 0.94 | 0.95 | 0.95 |
-| Olumsuz | 0.77 | 0.74 | 0.76 |
+Nötr örneklerin büyük bölümü Vikipedi kaynaklıdır. Günlük dilde nötr bir mesaj, ansiklopedi cümlesinden farklı görünebilir. Ayrıca “Kargo gecikti ama ürün harika” gibi bir yorumda tek etiket iki farklı görüşü tam olarak yansıtamaz.
 
-Kaynağa göre doğruluk:
-
-| Kaynak | Doğruluk | Cümle |
-|---|---|---|
-| wiki | 0.997 | 17.049 |
-| urun_yorumlari | 0.937 | 23.485 |
-| HUMIR | 0.875 | 6.414 |
-| magaza_yorumlari | 0.797 | 861 |
-| tweet-pn | 0.688 | 1.096 |
-| random | 0.465 | 43 |
-
-`class_weight="balanced"` öncesinde olumsuz sınıf için kesinlik 0.83, duyarlılık 0.69, F1 0.75 idi. Ayar duyarlılığı artırdı, kesinliği düşürdü; makro F1 (0.899) değişmedi.
-
-![Karışıklık matrisi](sonuclar/karisiklik_matrisi.png)
-![Etkili kelimeler](sonuclar/etkili_kelimeler.png)
-
-## Sınırlılıklar
-
-- **Nötr sınıf aslında "Vikipedi stili" öğreniyor.** Veri setinde nötr cümleler Vikipedi'den, olumlu ve olumsuzlar yorum sitelerinden geliyor. Model nötrü gerçekten "duygu yok" diye değil, resmi ve uzun ansiklopedi diline bakarak ayırıyor. Nötr sınıftaki 0.99 F1 ve wiki kaynağındaki 0.997 doğruluk bu yüzden şişkin. Ayar öncesi denemede "Ankara Türkiye'nin başkentidir" gibi kısa bir bilgi cümlesini model nötr yerine olumlu tahmin etti. Ayardan sonra aynı cümleyi doğru tahmin etti, ancak tek bir örnek sorunun çözüldüğünü göstermez.
-- **Olumsuz sınıf en zayıf halka.** Eğitimde en az örneği olan sınıf olduğu için F1 değeri 0.76'da kaldı, olumsuz cümlelerin yaklaşık dörtte biri kaçıyor.
-- **Tweetler ve mağaza yorumları** kısa ve gürültülü olduğu için ürün yorumlarına göre daha zayıf sonuç veriyor.
-- **Karışık duygulu cümleler** ("kargo geç geldi ama ürün güzel") tek etiketle tam temsil edilemiyor.
-- Hız için eğitimde verinin küçük bir kısmı (30.000 cümle) kullanıldı. `--ornek 0` ile tüm veriyle eğitmek sonuçları değiştirebilir.
+Günlük dil seti geliştirme sırasında tekrar kullanıldı. 60 cümlelik [değerlendirme seti](degerlendirme/README.md) sentetiktir. Puanlar ilk etiket anahtarıyla hesaplandı. İnceleme dosyasındaki 6 etiket kullanıcıdan, 54 etiket aynı anahtardan geldi. Bu nedenle setin tamamı için bağımsız insan doğrulaması yapılmadı. Birbirinden farklı testlerin puanları ayrı raporlanır.
 
 ## Kurulum
 
-```bash
-pip install -r requirements.txt
+Yerel deneylerde Python 3.13 ve scikit-learn 1.10.0 kullanıldı. Aşağıdaki PowerShell komutlarını proje klasöründe çalıştırın. Zaten kurulu bir ortamınız varsa son komut yeterlidir.
+
+```powershell
+py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-## Çalıştırma
+Windows’ta kurulumu tamamladıktan sonra [baslat.cmd](baslat.cmd) dosyasını da kullanabilirsiniz.
 
-```bash
-python main.py                  # eğitimde en fazla 100.000 cümle kullanır
-python main.py --ornek 30000    # daha hızlı deneme
-python main.py --ornek 0        # tüm veriyi kullan (yavaş)
-```
+**Model seçimi.** Uygulama varsa `model/hibrit_v6.joblib` dosyasını, aksi hâlde `model/duygu_modeli.joblib` dosyasını açar. V6 ağırlıkları bu depodadır. BERTurk için geçerli bir yerel yapılandırma varsa o kullanılır. Diğer kurulumlarda uygulama yayımlanan modeli Hugging Face üzerinden indirir ve önbellekte tutar. Metinler uygulama sunucusunda işlenir. Hugging Face erişilemediğinde Hibrit SVM tek başına kullanılabilir.
 
-Grafikler `sonuclar/`, eğitilen model `model/` klasörüne kaydedilir (`.joblib` dosyası).
+| Sekme | Kullanım |
+|---|---|
+| Tek cümle | Metni yazın, modeli seçin ve **Tahmin et** düğmesine basın. Sınıf skorları olasılık değildir. |
+| Toplu analiz | CSV veya XLSX yükleyin, metin sütununu seçin. İlk sayfa, en çok 5.000 veri satırı ve 10 MB desteklenir. Boş kalan satırlar işaretlenir. |
+| Performans | Yukarıdaki deneylerin sabit sonuçlarını inceleyin. Yüklediğiniz dosya bu değerleri değiştirmez. |
 
-## Web arayüzü (Streamlit)
+Toplu analizde duygu dağılımını ve sık geçen kelimeleri görebilir, farklı tahminleri filtreleyebilirsiniz. Excel raporunda özet ve tüm satırların tahminleri ayrı sayfalardadır.
 
-Eğitilmiş modeli tarayıcıdan denemek için:
+## Deneyleri yeniden çalıştırma
 
-```bash
-streamlit run app.py
-```
+Kaggle arşivindeki `train.csv` ve `test.csv` dosyalarını `data/` klasörüne yerleştirin. Büyük veri dosyaları Git dışında tutulur. Komutları proje kökünden çalıştırın.
 
-Açılan sayfada bir cümle yaz ya da örnek butonlarından birini seç. Model duyguyu tahmin eder ve her sınıf için skorunu gösterir (skorlar olasılık değildir). Arayüz, `model/duygu_modeli.joblib` dosyasını kullanır. Bu dosya repoda hazırdır; kendin yeniden eğitmek istersen `python main.py` komutunu çalıştır.
+| Komut | Amaç |
+|---|---|
+| `python deney_120.py` | Ek 120 örneğin etkisini ölçer. |
+| `python deney_hibrit.py` | Karakter ve hibrit özellikleri aynı eğitim setinde karşılaştırır. |
+| `python deney_240.py` | V6 için C değerini doğrulama setinde seçer ve test sonuçlarını yazdırır. |
+| `python v6_egit.py` | Hibrit modeli kaydeder. Mevcut V6 dosyasının üzerine yazmaz. |
+| `python degerlendirme/karsilastir.py` | V5 ve V6 için 60 cümlelik değerlendirme raporlarını yeniler. |
 
-## Klasör yapısı
+Bu tabloda `python` etkin sanal ortamın yorumlayıcısıdır. Windows’ta doğrudan `.venv\Scripts\python.exe` kullanılabilir.
 
-```
-turkce-duygu-analizi/
-├── main.py
-├── app.py
-├── requirements.txt
-├── data/
-│   └── ornek_cumleler.csv
-├── sonuclar/
-└── model/
-    └── duygu_modeli.joblib
-```
-
-## Geliştirme fikirleri
-
-- Hiperparametre ayarı (`GridSearchCV`)
-- Türkçe için hazır modellerle (örn. BERTurk) karşılaştırmak
+> **Başlangıç modeli için uyarı**
+> `python main.py --ornek 30000` Naive Bayes, lojistik regresyon ve doğrusal SVM modellerini karşılaştırarak seçilen modeli `model/duygu_modeli.joblib` üzerine yazar. Eğitim dosyası yoksa 60 satırlık örnek veri kullanılır. Kayıtlı modeli korumak için önce yedek alın. Arayüzü açmak için eğitim gerekmez.

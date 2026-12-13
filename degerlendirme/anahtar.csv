@@ -1,0 +1,61 @@
+﻿id,text,label,konu
+D01,"Kasiyer indirim kuponumu hatırlattı, çok hoşuma gitti.",Positive,Alışveriş
+D02,lavaboyu yine tıkalı bırakmışlar çıldıracağım,Negative,Ev
+D03,Seni yıllar sonra görmek içimi ısıttı.,Positive,Sosyal
+D04,fişi de poşete koyar mısınız?,Notr,Alışveriş
+D05,"Taksimetreyi açmadı, bir daha o durağı aramam.",Negative,Ulaşım
+D06,Buluşmayı perşembeye aldık,Notr,Sosyal
+D07,Orada beni tanımazdan gelmen çok ağır geldi.,Negative,Sosyal
+D08,"Yüz tanıma gözlükle bile çalışıyor, şahane.",Positive,Teknoloji
+D09,"İki tane sol ayakkabı göndermişler, akıl alır gibi değil.",Negative,Alışveriş
+D10,Kampanya dedikleri şey göz boyamadan ibaret.,Negative,Alışveriş
+D11,Hoparlörü salonun köşesine koyduk,Notr,Teknoloji
+D12,Davetini geri çevirmediğime çok sevindim.,Positive,Sosyal
+D13,Yan daireye dün taşındılar.,Notr,Ev
+D14,Kaskı alıp aşağı iniyorum,Notr,Ulaşım
+D15,Mutfaktaki rutubet kokusuna katlanamıyorum.,Negative,Ev
+D16,Mutfak penceresi avluya bakıyor.,Notr,Ev
+D17,"Bu sabah hiç beklemeden taksi buldum, şanslı günümdeyim.",Positive,Ulaşım
+D18,İskeleye kadar bisiklet yolu yapmaları süper olmuş,Positive,Ulaşım
+D19,"bu fiyata tek çorap mı, şaka mı bu?",Negative,Alışveriş
+D20,"Sesi biraz açınca cızırdıyor, hiç sarmadı",Negative,Teknoloji
+D21,Dolmuştan belediyenin önünde indim.,Notr,Ulaşım
+D22,Senin arkadaş grubuna bayıldım,Positive,Sosyal
+D23,kulaklığı çıkarıp tekrar bağlanacağım,Notr,Teknoloji
+D24,yine sesin kesildi bu hat beni deli edecek,Negative,Teknoloji
+D25,iyi ki bulaşıkları halletmişsin çok makbule geçti,Positive,Ev
+D26,bardakları üst rafa dizdim,Notr,Ev
+D27,Komşunun matkabı yüzünden bir pazar uykum vardı o da gitti.,Negative,Ev
+D28,bu hat bir kere de vaktinde geçmez mi?,Negative,Ulaşım
+D29,Çamaşırlar balkonda asılı,Notr,Ev
+D30,"Beni çağırmayı bile düşünmemişler, üzüldüm.",Negative,Sosyal
+D31,Bu evde en sevdiğim yer mutfak oldu.,Positive,Ev
+D32,sohbetin devamını yarın dinlerim,Notr,Sosyal
+D33,bu fiyata kaçırmayın derim,Positive,Alışveriş
+D34,benimle böyle dalga geçmen hiç hoş değil,Negative,Sosyal
+D35,"Kimse haber vermeden planı değiştirmiş, pes doğrusu",Negative,Sosyal
+D36,Ceketin iç kısmında iki cep var,Notr,Alışveriş
+D37,"Mis gibi olmuş burası, neyle sildin?",Positive,Ev
+D38,gece seferi koymuşlar ilaç gibi geldi,Positive,Ulaşım
+D39,"İneceğim durağı söylememe rağmen geçip gitti, çok kızdım.",Negative,Ulaşım
+D40,ne zamandır böyle kahkaha atmamıştım,Positive,Sosyal
+D41,"Yedek düğme bile koymuşlar, ne güzel düşünmüşler",Positive,Alışveriş
+D42,"Komşum ben yokken çiçeklere bakmış, ne kadar düşünceli.",Positive,Ev
+D43,"Halıdaki leke daha da yayıldı, moralim bozuldu",Negative,Ev
+D44,sesin şimdi cam gibi geliyor,Positive,Teknoloji
+D45,Taksi plakasını mesaj olarak ilettim.,Notr,Ulaşım
+D46,Tek tuşla eski sürüme dönebilmek büyük kolaylık.,Positive,Teknoloji
+D47,Bu kadar küçük bir hoparlörden nasıl bu kadar iyi ses çıkıyor?,Positive,Teknoloji
+D48,Liseden iki arkadaşla karşılaştım.,Notr,Sosyal
+D49,Davetiyede başlangıç saati sekiz yazıyor.,Notr,Sosyal
+D50,Sürüm numarası ayarlar menüsünde yazıyor.,Notr,Teknoloji
+D51,"Yüzümü bir türlü tanımıyor, bu özellikten soğudum.",Negative,Teknoloji
+D52,"Şoför ben inene kadar bekledi, çok nazikti.",Positive,Ulaşım
+D53,"İplikleri sökülmeye başladı bile, yazık parama",Negative,Alışveriş
+D54,"Güncelleme dedikleri bu mu, hiçbir menüyü bulamıyorum.",Negative,Teknoloji
+D55,Kutunun üzerinde 39 yazıyor.,Notr,Alışveriş
+D56,Ayakkabının kalıbı tam ayağıma göre.,Positive,Alışveriş
+D57,Kuponu kasada okutuyorsunuz.,Notr,Alışveriş
+D58,Ekran kilidini parmak iziyle açıyorum.,Notr,Teknoloji
+D59,son minibüs kaçta geçiyor?,Notr,Ulaşım
+D60,Şu yokuşta bir de bisikleti taşımaktan belim koptu,Negative,Ulaşım

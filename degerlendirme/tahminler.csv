@@ -1,0 +1,61 @@
+﻿id,text,label,konu,V5,V6
+D01,"Kasiyer indirim kuponumu hatırlattı, çok hoşuma gitti.",Olumlu,Alışveriş,Olumlu,Olumlu
+D02,lavaboyu yine tıkalı bırakmışlar çıldıracağım,Olumsuz,Ev,Olumlu,Olumlu
+D03,Seni yıllar sonra görmek içimi ısıttı.,Olumlu,Sosyal,Nötr,Nötr
+D04,fişi de poşete koyar mısınız?,Nötr,Alışveriş,Olumlu,Olumlu
+D05,"Taksimetreyi açmadı, bir daha o durağı aramam.",Olumsuz,Ulaşım,Olumsuz,Olumsuz
+D06,Buluşmayı perşembeye aldık,Nötr,Sosyal,Olumlu,Nötr
+D07,Orada beni tanımazdan gelmen çok ağır geldi.,Olumsuz,Sosyal,Olumsuz,Olumsuz
+D08,"Yüz tanıma gözlükle bile çalışıyor, şahane.",Olumlu,Teknoloji,Olumlu,Olumlu
+D09,"İki tane sol ayakkabı göndermişler, akıl alır gibi değil.",Olumsuz,Alışveriş,Olumsuz,Olumsuz
+D10,Kampanya dedikleri şey göz boyamadan ibaret.,Olumsuz,Alışveriş,Olumlu,Nötr
+D11,Hoparlörü salonun köşesine koyduk,Nötr,Teknoloji,Olumlu,Nötr
+D12,Davetini geri çevirmediğime çok sevindim.,Olumlu,Sosyal,Olumlu,Olumlu
+D13,Yan daireye dün taşındılar.,Nötr,Ev,Nötr,Nötr
+D14,Kaskı alıp aşağı iniyorum,Nötr,Ulaşım,Olumlu,Olumlu
+D15,Mutfaktaki rutubet kokusuna katlanamıyorum.,Olumsuz,Ev,Olumlu,Olumlu
+D16,Mutfak penceresi avluya bakıyor.,Nötr,Ev,Nötr,Nötr
+D17,"Bu sabah hiç beklemeden taksi buldum, şanslı günümdeyim.",Olumlu,Ulaşım,Olumlu,Olumlu
+D18,İskeleye kadar bisiklet yolu yapmaları süper olmuş,Olumlu,Ulaşım,Olumlu,Olumlu
+D19,"bu fiyata tek çorap mı, şaka mı bu?",Olumsuz,Alışveriş,Olumlu,Olumlu
+D20,"Sesi biraz açınca cızırdıyor, hiç sarmadı",Olumsuz,Teknoloji,Olumlu,Olumlu
+D21,Dolmuştan belediyenin önünde indim.,Nötr,Ulaşım,Nötr,Nötr
+D22,Senin arkadaş grubuna bayıldım,Olumlu,Sosyal,Olumlu,Olumlu
+D23,kulaklığı çıkarıp tekrar bağlanacağım,Nötr,Teknoloji,Olumlu,Olumlu
+D24,yine sesin kesildi bu hat beni deli edecek,Olumsuz,Teknoloji,Olumsuz,Olumsuz
+D25,iyi ki bulaşıkları halletmişsin çok makbule geçti,Olumlu,Ev,Olumlu,Olumlu
+D26,bardakları üst rafa dizdim,Nötr,Ev,Nötr,Nötr
+D27,Komşunun matkabı yüzünden bir pazar uykum vardı o da gitti.,Olumsuz,Ev,Nötr,Nötr
+D28,bu hat bir kere de vaktinde geçmez mi?,Olumsuz,Ulaşım,Olumsuz,Olumsuz
+D29,Çamaşırlar balkonda asılı,Nötr,Ev,Nötr,Nötr
+D30,"Beni çağırmayı bile düşünmemişler, üzüldüm.",Olumsuz,Sosyal,Olumsuz,Olumsuz
+D31,Bu evde en sevdiğim yer mutfak oldu.,Olumlu,Ev,Olumlu,Olumlu
+D32,sohbetin devamını yarın dinlerim,Nötr,Sosyal,Olumlu,Nötr
+D33,bu fiyata kaçırmayın derim,Olumlu,Alışveriş,Olumlu,Olumlu
+D34,benimle böyle dalga geçmen hiç hoş değil,Olumsuz,Sosyal,Olumsuz,Olumsuz
+D35,"Kimse haber vermeden planı değiştirmiş, pes doğrusu",Olumsuz,Sosyal,Olumsuz,Olumsuz
+D36,Ceketin iç kısmında iki cep var,Nötr,Alışveriş,Nötr,Nötr
+D37,"Mis gibi olmuş burası, neyle sildin?",Olumlu,Ev,Olumlu,Olumlu
+D38,gece seferi koymuşlar ilaç gibi geldi,Olumlu,Ulaşım,Olumlu,Olumlu
+D39,"İneceğim durağı söylememe rağmen geçip gitti, çok kızdım.",Olumsuz,Ulaşım,Olumlu,Olumlu
+D40,ne zamandır böyle kahkaha atmamıştım,Olumlu,Sosyal,Olumlu,Nötr
+D41,"Yedek düğme bile koymuşlar, ne güzel düşünmüşler",Olumlu,Alışveriş,Olumlu,Olumlu
+D42,"Komşum ben yokken çiçeklere bakmış, ne kadar düşünceli.",Olumlu,Ev,Olumlu,Olumlu
+D43,"Halıdaki leke daha da yayıldı, moralim bozuldu",Olumsuz,Ev,Olumsuz,Olumsuz
+D44,sesin şimdi cam gibi geliyor,Olumlu,Teknoloji,Olumlu,Olumlu
+D45,Taksi plakasını mesaj olarak ilettim.,Nötr,Ulaşım,Nötr,Nötr
+D46,Tek tuşla eski sürüme dönebilmek büyük kolaylık.,Olumlu,Teknoloji,Olumlu,Olumlu
+D47,Bu kadar küçük bir hoparlörden nasıl bu kadar iyi ses çıkıyor?,Olumlu,Teknoloji,Olumlu,Olumlu
+D48,Liseden iki arkadaşla karşılaştım.,Nötr,Sosyal,Nötr,Nötr
+D49,Davetiyede başlangıç saati sekiz yazıyor.,Nötr,Sosyal,Nötr,Nötr
+D50,Sürüm numarası ayarlar menüsünde yazıyor.,Nötr,Teknoloji,Olumlu,Olumlu
+D51,"Yüzümü bir türlü tanımıyor, bu özellikten soğudum.",Olumsuz,Teknoloji,Olumsuz,Olumsuz
+D52,"Şoför ben inene kadar bekledi, çok nazikti.",Olumlu,Ulaşım,Olumlu,Olumlu
+D53,"İplikleri sökülmeye başladı bile, yazık parama",Olumsuz,Alışveriş,Olumsuz,Olumsuz
+D54,"Güncelleme dedikleri bu mu, hiçbir menüyü bulamıyorum.",Olumsuz,Teknoloji,Olumsuz,Olumsuz
+D55,Kutunun üzerinde 39 yazıyor.,Nötr,Alışveriş,Olumlu,Olumlu
+D56,Ayakkabının kalıbı tam ayağıma göre.,Olumlu,Alışveriş,Olumlu,Olumlu
+D57,Kuponu kasada okutuyorsunuz.,Nötr,Alışveriş,Olumlu,Olumlu
+D58,Ekran kilidini parmak iziyle açıyorum.,Nötr,Teknoloji,Olumlu,Olumlu
+D59,son minibüs kaçta geçiyor?,Nötr,Ulaşım,Nötr,Nötr
+D60,Şu yokuşta bir de bisikleti taşımaktan belim koptu,Olumsuz,Ulaşım,Olumsuz,Nötr

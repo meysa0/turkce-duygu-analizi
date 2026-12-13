@@ -7,3 +7,15 @@ venv/
 # Büyük veri dosyaları repoya eklenmez (örnek dosya hariç). Eğitilmiş model arayüz için repoda tutulur.
 data/train.csv
 data/test.csv
+
+bert_yerel.json
+# Yerel ayarlar, yedekler ve yeniden üretilebilen dosyalar
+.env
+.env.*
+.streamlit/secrets.toml
+deney_v2.zip
+model/duygu_modeli_v1.joblib
+berturk/model/
+*.safetensors
+data/gunluk_turkce.csv
+data/gunluk_turkce_60.csv

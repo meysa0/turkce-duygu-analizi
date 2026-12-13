@@ -1,0 +1,121 @@
+﻿text,label,dataset
+Yeni telefonumun performansından çok memnunum.,Positive,gunluk_turkce
+Telefonun sürekli donması beni sinirlendiriyor.,Negative,gunluk_turkce
+Telefonun ekranı 6.5 inç.,Notr,gunluk_turkce
+Bugünkü ders gerçekten çok keyifliydi.,Positive,gunluk_turkce
+Dersin bu kadar verimsiz geçmesi canımı sıktı.,Negative,gunluk_turkce
+Bugünkü ders saat ikide başladı.,Notr,gunluk_turkce
+Siparişimin bu kadar hızlı gelmesine sevindim.,Positive,gunluk_turkce
+Siparişimin eksik gelmesi hayal kırıklığı yarattı.,Negative,gunluk_turkce
+Siparişimi dün akşam oluşturdum.,Notr,gunluk_turkce
+Beklediğimden daha iyi çıktı,Positive,gunluk_turkce
+Bu paraya kesinlikle değmez,Negative,gunluk_turkce
+Ödemeyi kredi kartıyla yaptım,Notr,gunluk_turkce
+Aldığıma hiç pişman değilim.,Positive,gunluk_turkce
+İkinci kullanımda çalışmayı bıraktı.,Negative,gunluk_turkce
+Cihaz iki adet pille çalışıyor.,Notr,gunluk_turkce
+Uzun zamandır böyle güzel bir kahve içmemiştim,Positive,gunluk_turkce
+Kahvenin tadı su gibiydi,Negative,gunluk_turkce
+Kahvemi sütlü söyledim,Notr,gunluk_turkce
+Bugün her şey yolunda gitti.,Positive,gunluk_turkce
+Bütün günümü sıra bekleyerek geçirdim.,Negative,gunluk_turkce
+Bugün öğleden sonra bankaya gittim.,Notr,gunluk_turkce
+Yolculuk sandığım kadar yorucu değildi,Positive,gunluk_turkce
+Otobüste oturacak yer bile kalmamıştı,Negative,gunluk_turkce
+Otobüse üçüncü duraktan bindim,Notr,gunluk_turkce
+Bu kulaklıkla müzik dinlemek ayrı bir keyif.,Positive,gunluk_turkce
+Kulaklığın sol tarafından yine ses gelmiyor.,Negative,gunluk_turkce
+Kulaklığı bilgisayara kabloyla bağladım.,Notr,gunluk_turkce
+Bu tarifi kesin yine yaparım,Positive,gunluk_turkce
+Çorba o kadar tuzluydu ki içemedim,Negative,gunluk_turkce
+Çorbaya iki bardak su ekledim,Notr,gunluk_turkce
+Sunumda herkesin söz almasına sevindim.,Positive,gunluk_turkce
+Toplantının habersiz iptal edilmesine sinirlendim.,Negative,gunluk_turkce
+Sunumu toplantıdan sonra ekibe yolladım.,Notr,gunluk_turkce
+Yeni sefer saatleri çok işime yaradı,Positive,gunluk_turkce
+Bu aktarma işi beni bezdirdi,Negative,gunluk_turkce
+Vapura geçmek için hangi durakta iniyoruz?,Notr,gunluk_turkce
+Kütüphanenin yeni okuma salonuna bayıldım!,Positive,gunluk_turkce
+Fotokopi makinesi yine kâğıdı sıkıştırdı!,Negative,gunluk_turkce
+Kitabı hangi şubeye iade edebilirim?,Notr,gunluk_turkce
+Bu bölümde gülmekten karnım ağrıdı.,Positive,gunluk_turkce
+Dizinin sonu beni hiç tatmin etmedi.,Negative,gunluk_turkce
+İkinci sezon sekiz bölümden oluşuyor.,Notr,gunluk_turkce
+Paketten çıkan küçük not günümü güzelleştirdi,Positive,gunluk_turkce
+"İadeyi hâlâ yatırmadılar, bıktım artık",Negative,gunluk_turkce
+İade kodunu mesajla aldım,Notr,gunluk_turkce
+Uygulamaya eklenen arama özelliği çok pratik.,Positive,gunluk_turkce
+Her girişte yeniden şifre istemesi can sıkıcı.,Negative,gunluk_turkce
+Uygulamanın dilini Türkçe olarak değiştirdim.,Notr,gunluk_turkce
+Ne güzel bir sürpriz bu!,Positive,gunluk_turkce
+Bilet alırken bu kadar uğraşılır mı?,Negative,gunluk_turkce
+Biletleri nereden alıyoruz,Notr,gunluk_turkce
+"Hiç zorlanmadan kurdum, gayet memnunum.",Positive,gunluk_turkce
+Bu masa en ufak harekette sallanıyor.,Negative,gunluk_turkce
+Masanın genişliği seksen santimetre.,Notr,gunluk_turkce
+Böyle güzel bir manzara görmüş müydün hiç?,Positive,gunluk_turkce
+Odaya sinen sigara kokusundan uyuyamadım,Negative,gunluk_turkce
+Oda anahtarını resepsiyona bıraktım,Notr,gunluk_turkce
+"Yeni ayakkabılar ayağımı hiç vurmadı, çok rahatlar.",Positive,gunluk_turkce
+Daha ilk yıkamada rengi soldu.,Negative,gunluk_turkce
+Bu modelin lacivertini denedim.,Notr,gunluk_turkce
+Eski fotoğrafları bulunca yüzüm güldü.,Positive,gunluk_turkce
+Mezuniyet fotoğraflarımın silinmesine çok üzüldüm.,Negative,gunluk_turkce
+Fotoğrafları tarih sırasına göre dizdim.,Notr,gunluk_turkce
+İyi ki bisikletle gelmişim,Positive,gunluk_turkce
+"Bisikletin zinciri yine attı, yolda kaldım",Negative,gunluk_turkce
+Bisikleti girişteki demire kilitledim,Notr,gunluk_turkce
+"Bu kadar kolay randevu alacağımı hiç sanmazdım, çok sevindim.",Positive,gunluk_turkce
+Randevumu bana sormadan değiştirmeleri hiç hoşuma gitmedi.,Negative,gunluk_turkce
+Randevu tarihini cuma gününe aldım.,Notr,gunluk_turkce
+"Sonunda kendi ekmeğimi yaptım, tadı şahane!",Positive,gunluk_turkce
+Bu fırın neden her seferinde ekmeğin altını yakıyor?,Negative,gunluk_turkce
+Hamuru ne kadar dinlendiriyorsun?,Notr,gunluk_turkce
+Bence bu renk salona çok yakıştı,Positive,gunluk_turkce
+Perdeler gelince odanın bütün havası kaçtı,Negative,gunluk_turkce
+Salondaki perdeleri yıkamaya verdim,Notr,gunluk_turkce
+Derste çözdüğümüz örnekler konuyu anlamamı kolaylaştırdı.,Positive,gunluk_turkce
+Bu kadar emek verip düşük not almak moralimi bozdu.,Negative,gunluk_turkce
+Sınavda ilk üç üniteden sorumluyuz.,Notr,gunluk_turkce
+O gol için maça gitmeye değdi,Positive,gunluk_turkce
+Son dakikada gol yemek çok koydu,Negative,gunluk_turkce
+Maçı evden izledik,Notr,gunluk_turkce
+"Yeni tarifeyle faturam yarıya indi, çok iyi oldu.",Positive,gunluk_turkce
+"Kullanmadığım paket için ücret kesmişler, şikâyetçiyim.",Negative,gunluk_turkce
+Fatura kesim tarihim her ayın on ikisi.,Notr,gunluk_turkce
+"Şu kedinin patilerine bak, ne tatlı!",Positive,gunluk_turkce
+Veterinerde iki saat beklemekten perişan olduk!,Negative,gunluk_turkce
+Kedinin aşı karnesi hangi çekmecede?,Notr,gunluk_turkce
+Bu oyunda en sevdiğim şey müzikler,Positive,gunluk_turkce
+"Oyun sürekli başa sarıyor, hevesim kaçtı",Negative,gunluk_turkce
+Oyunu iki kişi oynadık,Notr,gunluk_turkce
+"Beklemeye değdi, konser müthişti.",Positive,gunluk_turkce
+Sahneyi göremeyince konserden hiç keyif alamadım.,Negative,gunluk_turkce
+Konserin ilk yarısında dört parça çaldılar.,Notr,gunluk_turkce
+Sabah yürüyüşü bana çok iyi geldi,Positive,gunluk_turkce
+Parktaki çöpleri görünce sinirim bozuldu,Negative,gunluk_turkce
+Yürüyüşe sahilden başladık,Notr,gunluk_turkce
+Bu kadar sessiz çalışan bir makine bulduğuma sevindim.,Positive,gunluk_turkce
+Makineden gelen ses yüzünden başım ağrıdı.,Negative,gunluk_turkce
+Makineyi kısa programa ayarladım.,Notr,gunluk_turkce
+"İyi ki aradın, sesini duymak güzeldi",Positive,gunluk_turkce
+Mesajımı görüp cevap vermemene kırıldım,Negative,gunluk_turkce
+Sana yeni numaramı mesajla attım,Notr,gunluk_turkce
+Bu kadar güzel bir haber alınca insan sevinmez mi?,Positive,gunluk_turkce
+Bunca yolu boşuna mı geldik şimdi?,Negative,gunluk_turkce
+Haberleri radyodan dinledim,Notr,gunluk_turkce
+"Çevirisi çok akıcıydı, kitabı bir oturuşta bitirdim.",Positive,gunluk_turkce
+Kitabın sonu o kadar tahmin edilebilirdi ki sıkıldım.,Negative,gunluk_turkce
+Roman üç kardeşin hayatını anlatıyor.,Notr,gunluk_turkce
+İş görüşmem umduğumdan iyi geçti,Positive,gunluk_turkce
+Görüşmede sözümü sürekli kesmeleri rahatsız etti,Negative,gunluk_turkce
+Görüşmeye insan kaynaklarından iki kişi katıldı,Notr,gunluk_turkce
+"Çiçeklerim açmış, sabah sabah neşem yerine geldi.",Positive,gunluk_turkce
+"Fidelerin hepsi kurumuş, çok üzüldüm.",Negative,gunluk_turkce
+Saksıları balkonun sağ tarafına taşıdım.,Notr,gunluk_turkce
+Bu manzaraya karşı kahvaltı yapmaya doyulur mu?,Positive,gunluk_turkce
+Otelin kahvaltısı tam bir hayal kırıklığı!,Negative,gunluk_turkce
+Kahvaltı hangi katta veriliyor?,Notr,gunluk_turkce
+"Yedekten geri yükleyince hiçbir dosyam kaybolmadı, çok rahatladım.",Positive,gunluk_turkce
+"Güncellemeden sonra bilgisayar açılmıyor, işlerim aksadı.",Negative,gunluk_turkce
+Dosyaları harici diske kopyaladım.,Notr,gunluk_turkce
