@@ -1,8 +1,10 @@
 # Türkçe Duygu Analizi
 
+[![Testler](https://github.com/meysa0/turkce-duygu-analizi/actions/workflows/testler.yml/badge.svg)](https://github.com/meysa0/turkce-duygu-analizi/actions/workflows/testler.yml)
+
 Türkçe yorumları **olumlu**, **olumsuz** veya **nötr** olarak sınıflandıran Streamlit uygulaması. Tek bir cümleyi inceleyebilir, CSV veya Excel dosyası yükleyebilir ve modellerin hangi yorumlarda farklı karar verdiğini görebilirsiniz.
 
-[Hugging Face modeli](https://huggingface.co/meysa0/berturk-turkce-duygu-analizi) · [Canlı demo](https://apb3elsuatecbisvea9rrw.streamlit.app) · [Kurulum](#kurulum) · [Deney sonuçları](#deney-sonuçları) · [BERTurk eğitimi](berturk/README.md)
+[Hugging Face modeli](https://huggingface.co/meysa0/berturk-turkce-duygu-analizi) · [Canlı demo](https://apb3elsuatecbisvea9rrw.streamlit.app) · [Kurulum](#kurulum) · [Deney sonuçları](#deney-sonuçları) · [BERTurk eğitimi](berturk/README.md) · [Testler](#testler)
 
 > Hızlı bir deneme için **Hibrit SVM** seçin. **Karşılaştır** seçeneği iki modelin kararlarını yan yana gösterir. İlk BERTurk isteğinde yaklaşık 443 MB ağırlık indirilir.
 
@@ -62,6 +64,19 @@ Windows’ta kurulumu tamamladıktan sonra [baslat.cmd](baslat.cmd) dosyasını 
 | Performans | Yukarıdaki deneylerin sabit sonuçlarını inceleyin. Yüklediğiniz dosya bu değerleri değiştirmez. |
 
 Toplu analizde duygu dağılımını ve sık geçen kelimeleri görebilir, farklı tahminleri filtreleyebilirsiniz. Excel raporunda özet ve tüm satırların tahminleri ayrı sayfalardadır.
+
+## Testler
+
+`tests/` klasöründeki testler her push'ta GitHub Actions ile otomatik çalışır.
+
+- **Ön işleme:** Türkçe küçük harf dönüşümü, bağlantı ve kullanıcı adı temizliği, noktalama öncesi boşluklar.
+- **Model davranışı:** Açık olumlu ve olumsuz cümleler, olumsuzlama ("güzel" → "hiç güzel değil") ve biçim değişikliklerine (boşluk, büyük harf, bağlantı, kullanıcı adı) karşı tutarlılık.
+- **Bilinen sınırlılıklar** `xfail` ile işaretlidir: sona nokta eklemek bazı tahminleri hâlâ Nötr'e çeviriyor ve kısa günlük nötr cümleler tanınmıyor. Bu testler bir gün geçmeye başlarsa uyarı verir.
+
+```bash
+pip install -r requirements-test.txt
+python -m pytest
+```
 
 ## Deneyleri yeniden çalıştırma
 
