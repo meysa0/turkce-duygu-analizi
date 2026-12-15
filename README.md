@@ -43,6 +43,22 @@ Nötr örneklerin büyük bölümü Vikipedi kaynaklıdır. Günlük dilde nötr
 
 Günlük dil seti geliştirme sırasında tekrar kullanıldı. 60 cümlelik [değerlendirme seti](degerlendirme/README.md) sentetiktir. Puanlar ilk etiket anahtarıyla hesaplandı. İnceleme dosyasındaki 6 etiket kullanıcıdan, 54 etiket aynı anahtardan geldi. Bu nedenle setin tamamı için bağımsız insan doğrulaması yapılmadı. Birbirinden farklı testlerin puanları ayrı raporlanır.
 
+## Gerçek TikTok yorumları testi
+
+Modeller, glutensiz yemek içerikleri paylaşan bir TikTok hesabındaki ([@glutenfreerumeysa](https://www.tiktok.com/@glutenfreerumeysa)) 15 videonun altına yazılmış gerçek yorumlarla da sınandı. Boş, yalnızca emoji ya da yalnızca kullanıcı etiketi içeren yorumlar çıkarıldıktan sonra **102 yorum** kaldı: 57 olumlu, 34 nötr ve 11 olumsuz. Etiketler tek kişi tarafından, model tahminleri görülmeden belirlendi. Yorumlar başka kişilere ait olduğu için ham metinler depoya eklenmedi.
+
+| Model | Doğruluk | Makro F1 | Nötr F1 | Olumlu F1 | Olumsuz F1 |
+|---|---:|---:|---:|---:|---:|
+| Hibrit SVM | %60,78 | **0,5572** | **0,292** | 0,713 | **0,667** |
+| BERTurk | %60,78 | 0,4384 | 0,056 | **0,777** | 0,483 |
+| Her yoruma “olumlu” diyen taban çizgisi | %55,88 | 0,2390 | 0 | 0,717 | 0 |
+
+- **Nötr sınıfı en zor sınıf oldu.** Gerçek yorumlardaki nötr mesajların çoğu soru ya da istekti. BERTurk 34 nötr yorumdan yalnızca 1’ini, Hibrit SVM 7’sini doğru sınıflandırdı. Eğitimdeki nötr örneklerin büyük bölümü Vikipedi cümlesi olduğu için modeller soru biçimindeki günlük mesajları çoğunlukla olumlu sandı.
+- **Sıralama tersine döndü.** Ana testte önde olan BERTurk, bu sette makro F1’de Hibrit SVM’nin gerisinde kaldı.
+- **İki model de taban çizgisini yalnızca 4,9 puan geçti.** Ana testteki yüksek başarı, gerçek sosyal medya yorumlarına aynı ölçüde taşınmadı.
+
+Örneklem küçük ve sınıflar dengesiz olduğu için bu sonuçlar kesin bir sıralama değil, yön gösteren bir bulgudur. BERTurk tahminleri [canlı demodaki](https://apb3elsuatecbisvea9rrw.streamlit.app) modelle (revizyon `7fb0525`) alındı.
+
 ## Kurulum
 
 Yerel deneylerde Python 3.13 ve scikit-learn 1.10.0 kullanıldı. Aşağıdaki PowerShell komutlarını proje klasöründe çalıştırın. Zaten kurulu bir ortamınız varsa son komut yeterlidir.
